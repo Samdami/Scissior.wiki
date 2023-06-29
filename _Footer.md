@@ -21,13 +21,17 @@ The application is a URL shortener web application built using Flask, a Python w
 
 
 
+
 ## Get a copy
-It is believed that you have python installed already. Open CMD or terminal
+install python
+
+
+ Open CMD or terminal
 1. Clone this repo
 
 2. Open the directory
 ```sh
-cd pipcut
+cd scissior
 ```
 3. Create Virtual Environment
 ```sh
